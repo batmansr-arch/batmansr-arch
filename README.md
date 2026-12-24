@@ -45,7 +45,7 @@ I enjoy developing personal projects, exploring new technologies and turning ide
 
 **TOOLS & ENVIRONMENT**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" />
 
 </div>
 
